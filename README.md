@@ -2,11 +2,7 @@
 
 ### About me
 
-Software Engineer with 10+ years of experience designing and delivering regulatory and enterprise solutions in the Retail, Occupational Health, and Insurance sectors. I specialize in microservices architectures, REST APIs, and LDAP to AWS Cognito authentication migrations, with hands-on experience in Spring Boot, React (TypeScript/JavaScript), Angular 8, Node.js/Express, Oracle, and SQL Server. I have led technical teams and defined DevSecOps standards (Gitflow, CI/CD, Docker) that have reduced deployment times and improved production stability.
-
-### Working Experience
-
-
+Software Engineer with 10+ years of experience designing and delivering regulatory and enterprise solutions in the Retail, Occupational Health, and Insurance sectors. I specialize in microservices architectures, REST APIs, and LDAP to AWS Cognito authentication migrations, with hands-on experience in Spring Boot, React (TypeScript/JavaScript), Angular 8, Node.js/Express, Oracle, and SQL Server. I have led technical teams and defined DevSecOps standards (Gitflow, CI/CD, Docker) that have reduced deployment times and improved production stability.   
 
 ### Principal Skills
 
