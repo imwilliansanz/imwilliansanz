@@ -1,6 +1,12 @@
-# Hola, soy Willian 👋
+# Hola 👋, yo soy
+<div align="center">
+  <img src="assest/yo_seltfield.jpg" width="120" height="120" style="border-radius: 50%; border: 1px solid #ddd;">
+  <br>
+  <ins><strong>Willian Sanchez</strong></ins>
+  <p>Senior Software Engineer | Java Spring Boot | NodeJS | ExpressJS | Angular | React | Redux | TypeScript | AWS Cognito | Docker | Docker Containers & IA</p>
+</div>
 
-##### _Senior Software Engineer | Java Spring Boot | NodeJS | ExpressJS | Angular | React | Redux | TypeScript | AWS Cognito | Docker | Docker Containers & IA_
+---
 
 ## Acerca de mi   
 
@@ -20,3 +26,4 @@ Ingeniero de Software con 10+ años diseñando y entregando soluciones regulator
 - 📍 **Location:** <a> Valencia, Venezuela</a> VE   
 - 📧 **Email:** [imwillian.sanz@gmail.com](mailto:imwillian.sanz@gmail.com) 
 - 🎓 **Career:** Telecommunications Engineer ⚛️
+
