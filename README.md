@@ -1,34 +1,29 @@
-## Hi there 👋
+# Hola 👋, yo soy
+<div align="center">
+  <img src="assest/yo_seltfield.jpg" width="120" height="120" style="border-radius: 50%; border: 1px solid #ddd;">
+  <br>
+  <ins><strong>Willian Sanchez</strong></ins>
+  <p>Senior Software Engineer | Java Spring Boot | NodeJS | ExpressJS | Angular | React | Redux | TypeScript | AWS Cognito | Docker | Docker Containers & IA</p>
+</div>
 
-### About me
+---
 
-Software Engineer with 10+ years of experience designing and delivering regulatory and enterprise solutions in the Retail, Occupational Health, and Insurance sectors. I specialize in microservices architectures, REST APIs, and LDAP to AWS Cognito authentication migrations, with hands-on experience in Spring Boot, React (TypeScript/JavaScript), Angular 8, Node.js/Express, Oracle, and SQL Server. I have led technical teams and defined DevSecOps standards (Gitflow, CI/CD, Docker) that have reduced deployment times and improved production stability.   
+## Acerca de mi   
 
-### Principal Skills
+Ingeniero de Software con 10+ años diseñando y entregando soluciones regulatorias y empresariales en el área Retail, Salud Ocupacional y Seguros. Me especializo en arquitecturas de microservicios, APIs REST y migraciones de autenticación LDAP → AWS Cognito, con experiencia práctica en Spring Boot, React (TypeScript / JavaScript), Angular, Node.js/Express, Oracle y SQL Server. Lideré equipos técnicos y definí estándares DevSecOps (Gitflow, CI/CD, Docker) que redujeron tiempos de despliegue y mejoraron la estabilidad en producción.
 
+## 🚀 Principales aptitudes
+- Java Spring Boot 
+- NodeJS 
+- ExpressJS 
+- Angular 
+- React & Redux 
+- TypeScript 
+- AWS 
+- Docker
 
-
-### My Projects
-
-
-### Contact me
-
+## 📫 Cómo contactarme
 - 📍 **Location:** <a> Valencia, Venezuela</a> VE   
 - 📧 **Email:** [imwillian.sanz@gmail.com](mailto:imwillian.sanz@gmail.com) 
 - 🎓 **Career:** Telecommunications Engineer ⚛️
 
-
-<!--
-**imwilliansanz/imwilliansanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
