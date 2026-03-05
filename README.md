@@ -1,6 +1,6 @@
 # Hola 👋, yo soy
+## Willian Sanchez
 <div align="center">
-  <ins><strong>Willian Sanchez</strong></ins>
   <p>Senior Software Engineer | Java Spring Boot | NodeJS | ExpressJS | Angular | React | Redux | TypeScript | AWS Cognito | Docker | Docker Containers & IA</p>
 </div>
 
