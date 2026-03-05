@@ -1,7 +1,5 @@
 # Hola 👋, yo soy
 <div align="center">
-  <img src="assest/yo_seltfield.jpg" width="120" height="120" style="border-radius: 50%; border: 1px solid #ddd;">
-  <br>
   <ins><strong>Willian Sanchez</strong></ins>
   <p>Senior Software Engineer | Java Spring Boot | NodeJS | ExpressJS | Angular | React | Redux | TypeScript | AWS Cognito | Docker | Docker Containers & IA</p>
 </div>
