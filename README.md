@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="assest/yo_seltfield.jpg" width="120" height="120" style="border-radius: 50%; border: 3px solid #ddd;">
-  <br>
   <h1>Willian Sanchez</h1>
   <p>
     <strong>Senior Software Engineer & Telecomunication Enginner </strong>
